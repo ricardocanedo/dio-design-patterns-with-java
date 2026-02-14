@@ -1,3 +1,4 @@
+import ricardocanedo.testpatterns.FacadeTest;
 import ricardocanedo.testpatterns.SingletonTest;
 import ricardocanedo.testpatterns.StrategyTest;
 
@@ -7,6 +8,9 @@ public class App {
         // SingletonTest.goTestSingleton();
 
         // Strategy Pattern Test
-        StrategyTest.goTestStrategy();
+        // StrategyTest.goTestStrategy();
+
+        // Facade Pattern Test
+        FacadeTest.goTestFacade();
     }
 }
